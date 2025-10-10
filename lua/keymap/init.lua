@@ -1,8 +1,6 @@
 vim.keymap.set({"n", "i", "v"}, "<alt+space> ", "<Esc>", { noremap = true, silent = true })
 
-vim.keymap.set("n", "<leader>w", ":w<CR>", { desc='save file' })
-vim.keymap.set("n", "<leader>q", ":q<CR>", { desc='save file' })
-vim.keymap.set("n", "<leader>Q", ":q!<CR>", { desc='save file' })
+vim.keymap.set("n", "<leader>q", ":qa<CR>", { desc='close' })
 
 vim.keymap.set({"n", "v"}, "<leader>e", ":Ex<CR>", {})
 vim.keymap.set("n", "<leader>f", ":Neotree focus<CR>", {})
