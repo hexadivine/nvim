@@ -5,7 +5,8 @@ vim.cmd("set tabstop=4")
 vim.cmd("set shiftwidth=4")
 vim.cmd("set expandtab")
 vim.cmd("set paste")
-vim.cmd("colorscheme catppuccin")
 
 require("keymap")
 require("config.lazy")
+
+vim.cmd("colorscheme catppuccin")
